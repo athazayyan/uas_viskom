@@ -1,0 +1,131 @@
+/* ============================================================
+   DRINKING REMINDER - CONTENT STYLES (FIXED)
+   ============================================================ */
+
+/* Page animation when reminder active */
+body.drinking-reminder-active {
+  animation: pulse-bg 2s ease-in-out infinite !important;
+}
+
+@keyframes pulse-bg {
+  0%, 100% {
+    background-color: #ffebee !important;
+  }
+  50% {
+    background-color: #ffcdd2 !important;
+  }
+}
+
+/* ============================================================
+   FLOATING OVERLAY
+   ============================================================ */
+
+#drinking-reminder-overlay {
+  /* Positioning */
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) scale(0.8) !important;
+  
+  /* Layering */
+  z-index: 2147483647 !important;
+  
+  /* Animation */
+  opacity: 0 !important;
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55) !important;
+  
+  /* Interaction */
+  pointer-events: none !important;
+}
+
+#drinking-reminder-overlay.visible {
+  opacity: 1 !important;
+  transform: translate(-50%, -50%) scale(1) !important;
+}
+
+/* ============================================================
+   OVERLAY CONTENT
+   ============================================================ */
+
+#drinking-reminder-overlay .reminder-content {
+  /* Layout */
+  padding: 50px 60px !important;
+  
+  /* Background */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  border-radius: 25px !important;
+  
+  /* Shadow */
+  box-shadow: 
+    0 20px 60px rgba(0, 0, 0, 0.3),
+    0 0 0 1px rgba(255, 255, 255, 0.1) inset !important;
+  
+  /* Text */
+  text-align: center !important;
+  color: white !important;
+  
+  /* Other */
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+/* Icon */
+#drinking-reminder-overlay .reminder-icon {
+  font-size: 100px !important;
+  margin-bottom: 25px !important;
+  animation: bounce 1.5s ease-in-out infinite !important;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2)) !important;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0) !important;
+  }
+  50% {
+    transform: translateY(-25px) !important;
+  }
+}
+
+/* Title */
+#drinking-reminder-overlay .reminder-title {
+  font-size: 38px !important;
+  font-weight: 900 !important;
+  margin-bottom: 20px !important;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3) !important;
+  letter-spacing: 1px !important;
+  line-height: 1.2 !important;
+}
+
+/* Message */
+#drinking-reminder-overlay .reminder-message {
+  font-size: 20px !important;
+  opacity: 0.95 !important;
+  line-height: 1.6 !important;
+  font-weight: 500 !important;
+}
+
+/* Pulse ring animation */
+#drinking-reminder-overlay .reminder-pulse {
+  position: absolute !important;
+  top: 50% !important;
+  left: 50% !important;
+  width: 120px !important;
+  height: 120px !important;
+  border: 4px solid rgba(255, 255, 255, 0.6) !important;
+  border-radius: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  animation: pulse-ring 2.5s ease-out infinite !important;
+}
+
+@keyframes pulse-ring {
+  0% {
+    width: 120px !important;
+    height: 120px !important;
+    opacity: 1 !important;
+  }
+  100% {
+    width: 400px !important;
+    height: 400px !important;
+    opacity: 0 !important;
+  }
+}

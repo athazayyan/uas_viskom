@@ -1,0 +1,15 @@
+# Core dependencies (versi yang lebih fleksibel)
+opencv-python>=4.8.0
+numpy>=1.24.0,<2.0.0
+ultralytics>=8.0.0
+mediapipe>=0.10.0
+
+# API dependencies
+flask>=3.0.0
+flask-cors>=4.0.0
+
+setuptools>=65.0.0
+wheel>=0.38.0
+
+# Optional
+pillow>=10.0.0

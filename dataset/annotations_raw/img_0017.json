@@ -1,0 +1,24 @@
+[
+  {
+    "class": "face",
+    "top_left": [
+      224,
+      127
+    ],
+    "bottom_right": [
+      470,
+      442
+    ]
+  },
+  {
+    "class": "cup",
+    "top_left": [
+      305,
+      282
+    ],
+    "bottom_right": [
+      511,
+      449
+    ]
+  }
+]

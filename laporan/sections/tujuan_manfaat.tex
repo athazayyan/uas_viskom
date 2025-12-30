@@ -1,0 +1,118 @@
+\section{TUJUAN DAN MANFAAT}
+
+\subsection{Tujuan Penelitian}
+
+\subsubsection{Tujuan Umum}
+Mengembangkan sistem deteksi aktivitas minum secara real-time menggunakan computer vision yang terintegrasi dengan browser extension sebagai media pengingat interaktif.
+
+\subsubsection{Tujuan Khusus}
+
+\begin{enumerate}[noitemsep]
+    \item Membangun dataset custom untuk deteksi objek yang relevan dengan aktivitas minum (face, mouth, bottle, cup)
+    
+    \item Melatih model YOLO untuk mendeteksi objek dengan akurasi tinggi dalam kondisi real-time
+    
+    \item Mengimplementasikan algoritma spatial reasoning untuk menghitung jarak dan posisi objek
+    
+    \item Mengimplementasikan algoritma temporal analysis untuk mengurangi false positive detection
+    
+    \item Mengembangkan Flask API sebagai backend untuk melayani hasil deteksi
+    
+    \item Mengembangkan Chrome Extension dengan fitur:
+    \begin{itemize}
+        \item Real-time status update dari backend
+        \item Customizable reminder interval (1, 3, 5 menit)
+        \item Visual notification yang immersive
+        \item Persistent reminder sampai pengguna minum
+    \end{itemize}
+    
+    \item Mengintegrasikan seluruh komponen menjadi sistem end-to-end yang dapat digunakan secara praktis
+\end{enumerate}
+
+\subsection{Manfaat Penelitian}
+
+\subsubsection{Manfaat Akademik}
+
+\begin{itemize}[noitemsep]
+    \item \textbf{Pemahaman Mendalam}: Implementasi langsung teori computer vision meningkatkan pemahaman konsep
+    
+    \item \textbf{Project Portfolio}: Menghasilkan proyek lengkap yang dapat digunakan sebagai portfolio akademik dan profesional
+    
+    \item \textbf{Pengalaman Riset}: Mendapatkan pengalaman dalam melakukan riset, dari problem definition hingga deployment
+    
+    \item \textbf{Skill Development}: Meningkatkan kemampuan dalam:
+    \begin{itemize}
+        \item Deep Learning (YOLO, CNN)
+        \item Computer Vision (OpenCV)
+        \item Backend Development (Flask API)
+        \item Frontend Development (JavaScript, Chrome Extension)
+        \item System Integration
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Manfaat Praktis}
+
+\begin{enumerate}[noitemsep]
+    \item \textbf{Kesehatan Mahasiswa/Pekerja}:
+    \begin{itemize}
+        \item Membantu memastikan hidrasi yang cukup selama belajar/bekerja
+        \item Mengurangi risiko dehidrasi dan dampak negatifnya pada konsentrasi
+        \item Meningkatkan produktivitas dengan menjaga kondisi tubuh tetap optimal
+    \end{itemize}
+    
+    \item \textbf{User Experience yang Lebih Baik}:
+    \begin{itemize}
+        \item Pengingat yang lebih engaging dibanding notifikasi biasa
+        \item Verifikasi otomatis sehingga tidak ada false alarm
+        \item Customizable sesuai kebutuhan pengguna
+    \end{itemize}
+    
+    \item \textbf{Aplikasi Real-world}:
+    \begin{itemize}
+        \item Dapat digunakan langsung oleh mahasiswa dan pekerja remote
+        \item Tidak memerlukan hardware tambahan (hanya webcam standar)
+        \item Cross-platform (Windows, Mac, Linux)
+    \end{itemize}
+\end{enumerate}
+
+\subsubsection{Manfaat Teknologi}
+
+\begin{itemize}[noitemsep]
+    \item \textbf{Kontribusi Open Source}: Kode dapat dibagikan sebagai referensi untuk project serupa
+    
+    \item \textbf{Foundation untuk Pengembangan Lanjutan}:
+    \begin{itemize}
+        \item Dapat dikembangkan untuk mendeteksi aktivitas lain (makan, istirahat, olahraga)
+        \item Dapat diintegrasikan dengan smart home devices
+        \item Dapat dikembangkan menjadi mobile app
+    \end{itemize}
+    
+    \item \textbf{Case Study}: Menjadi contoh implementasi computer vision untuk behavior monitoring
+\end{itemize}
+
+\subsection{Target Pengguna}
+
+\begin{table}[H]
+\centering
+\caption{Segmentasi Target Pengguna}
+\begin{tabular}{|l|p{10cm}|}
+\hline
+\textbf{Segmen} & \textbf{Karakteristik} \\ \hline
+Mahasiswa & Sering lupa minum saat fokus mengerjakan tugas, belajar untuk ujian, atau coding \\ \hline
+Pekerja Remote & Bekerja dari rumah dengan waktu lama di depan komputer \\ \hline
+Content Creator & Menghabiskan waktu lama untuk editing video, streaming, atau desain \\ \hline
+Gamer & Bermain game untuk durasi panjang dan lupa waktu \\ \hline
+Developer & Coding marathon yang sering melupakan kebutuhan dasar \\ \hline
+\end{tabular}
+\end{table}
+
+\subsection{Impact yang Diharapkan}
+
+Jika sistem ini digunakan secara konsisten, diharapkan dapat:
+
+\begin{enumerate}[noitemsep]
+    \item Meningkatkan asupan air harian pengguna minimal 20-30\%
+    \item Mengurangi gejala dehidrasi ringan (sakit kepala, penurunan konsentrasi)
+    \item Meningkatkan produktivitas kerja/belajar sebesar 10-15\%
+    \item Membentuk habit minum air secara teratur dalam 21 hari (habit formation period)
+\end{enumerate}

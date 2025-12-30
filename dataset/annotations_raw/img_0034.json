@@ -1,0 +1,35 @@
+[
+  {
+    "class": "bottle",
+    "top_left": [
+      174,
+      301
+    ],
+    "bottom_right": [
+      348,
+      487
+    ]
+  },
+  {
+    "class": "face",
+    "top_left": [
+      245,
+      155
+    ],
+    "bottom_right": [
+      402,
+      349
+    ]
+  },
+  {
+    "class": "mouth",
+    "top_left": [
+      276,
+      289
+    ],
+    "bottom_right": [
+      370,
+      324
+    ]
+  }
+]

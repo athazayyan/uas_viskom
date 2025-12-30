@@ -1,0 +1,9 @@
+names:
+  0: face
+  1: mouth
+  2: bottle
+  3: cup
+nc: 4
+path: c:\Users\Gwirjayan\Desktop\uas-visikomputer\dataset_incremental
+train: images
+val: images

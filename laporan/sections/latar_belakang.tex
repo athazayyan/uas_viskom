@@ -1,0 +1,70 @@
+\section{LATAR BELAKANG}
+
+\subsection{Konteks Masalah}
+
+Hidrasi yang cukup merupakan faktor penting dalam menjaga kesehatan dan produktivitas, terutama bagi mahasiswa dan pekerja yang menghabiskan waktu lama di depan komputer. Penelitian menunjukkan bahwa dehidrasi ringan (1-2\% kehilangan berat badan) dapat menurunkan konsentrasi, memori jangka pendek, dan performa kognitif \cite{popkin2010water}. Namun, dalam kesibukan belajar atau bekerja, banyak orang lupa untuk minum air secara teratur.
+
+\subsection{Gap Teknologi}
+
+Saat ini, sebagian besar aplikasi pengingat minum air hanya mengandalkan \textit{timer} berbasis waktu tanpa memperhitungkan apakah pengguna benar-benar telah minum. Pendekatan ini memiliki beberapa kelemahan:
+
+\begin{enumerate}[noitemsep]
+    \item \textbf{Tidak Adaptif}: Pengingat muncul pada interval tetap tanpa mempertimbangkan aktivitas pengguna
+    \item \textbf{False Alarm}: Tetap mengirim notifikasi meskipun pengguna baru saja minum
+    \item \textbf{Mudah Diabaikan}: Notifikasi yang repetitif cenderung diabaikan setelah beberapa waktu
+    \item \textbf{Tidak Ada Verifikasi}: Tidak ada cara untuk memverifikasi apakah pengguna benar-benar minum
+\end{enumerate}
+
+\subsection{Motivasi Proyek}
+
+Proyek ini bermula dari pengalaman pribadi sebagai mahasiswa yang sering lupa minum saat fokus mengerjakan tugas atau coding. Setelah mempelajari mata kuliah Visi Komputer, khususnya materi tentang:
+
+\begin{itemize}[noitemsep]
+    \item \textbf{Object Detection} menggunakan YOLO (Topik 10)
+    \item \textbf{Object Tracking} untuk analisis temporal (Topik 11)
+    \item \textbf{Object Recognition} untuk klasifikasi multi-kelas (Topik 12)
+    \item \textbf{CNN} untuk deep learning (Topik 15)
+\end{itemize}
+
+Muncul ide untuk membuat sistem yang dapat secara \textit{otomatis} mendeteksi aktivitas minum menggunakan webcam dan memberikan pengingat visual yang lebih \textit{immersive} melalui browser extension.
+
+\subsection{Keunikan Solusi}
+
+Berbeda dengan aplikasi pengingat minum konvensional, sistem ini menawarkan:
+
+\begin{enumerate}[noitemsep]
+    \item \textbf{Deteksi Real-time}: Menggunakan computer vision untuk mendeteksi aktivitas minum secara otomatis
+    \item \textbf{Verifikasi Visual}: Sistem dapat memverifikasi bahwa pengguna benar-benar minum
+    \item \textbf{Pengingat Immersive}: Browser extension yang mengubah seluruh tampilan web sebagai pengingat
+    \item \textbf{Custom Model}: Menggunakan YOLO yang di-train khusus dengan dataset personal
+    \item \textbf{Timer Adaptif}: Interval pengingat dapat disesuaikan dengan kebutuhan (1, 3, 5 menit untuk testing)
+\end{enumerate}
+
+\subsection{Relevansi dengan Materi Kuliah}
+
+Proyek ini mengintegrasikan hampir seluruh materi yang dipelajari selama satu semester:
+
+\begin{table}[H]
+\centering
+\caption{Pemetaan Materi Kuliah dengan Implementasi Proyek}
+\begin{tabular}{|l|p{8cm}|}
+\hline
+\textbf{Topik} & \textbf{Implementasi dalam Proyek} \\ \hline
+Topik 3-4: Filtering \& Edge Detection & Preprocessing image untuk training YOLO \\ \hline
+Topik 10: Object Detection & Deteksi botol, gelas, wajah, mulut menggunakan YOLOv8 \\ \hline
+Topik 11: Object Tracking & Analisis temporal untuk menghindari false positive \\ \hline
+Topik 12: Object Recognition & Klasifikasi 4 objek: face, mouth, bottle, cup \\ \hline
+Topik 15: CNN & Arsitektur YOLO berbasis Convolutional Neural Network \\ \hline
+\end{tabular}
+\end{table}
+
+\subsection{Kontribusi Proyek}
+
+Proyek ini memberikan kontribusi dalam:
+
+\begin{itemize}[noitemsep]
+    \item \textbf{Akademik}: Implementasi praktis dari teori computer vision yang dipelajari
+    \item \textbf{Teknologi}: Sistem deteksi real-time dengan akurasi tinggi menggunakan custom dataset
+    \item \textbf{Kesehatan}: Aplikasi yang dapat membantu meningkatkan kebiasaan minum air
+    \item \textbf{User Experience}: Pendekatan baru dalam reminder system yang lebih engaging
+\end{itemize}
